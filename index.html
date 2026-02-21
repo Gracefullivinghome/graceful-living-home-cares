@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Graceful Living Home Cares</title>
+  <meta name="description" content="Graceful Living Home Cares provides compassionate, reliable in-home care you can trust." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Graceful Living Home Cares">
+        <img src="logo.png" alt="Graceful Living Home Cares logo" class="logo" />
+      </a>
+
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-primary" href="tel:+13466314089">Call Now</a>
+      </nav>
+
+      <button class="menu-btn" aria-label="Open menu" onclick="toggleMenu()">
+        ☰
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="#about" onclick="toggleMenu()">About</a>
+      <a href="#services" onclick="toggleMenu()">Services</a>
+      <a href="#contact" onclick="toggleMenu()">Contact</a>
+      <a class="btn btn-primary" href="tel:+13466314089" onclick="toggleMenu()">Call Now</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Compassionate In-Home Care You Can Trust</h1>
+          <p class="lead">
+            Graceful Living Home Cares supports clients and families with respectful, reliable, and
+            professional home care services.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#contact">Request a Call</a>
+            <a class="btn btn-outline" href="#services">View Services</a>
+          </div>
+
+          <div class="hero-badges">
+            <span class="badge">✔ Trained Caregivers</span>
+            <span class="badge">✔ Flexible Scheduling</span>
+            <span class="badge">✔ Family Communication</span>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <h2>Quick Contact</h2>
+          <p class="muted">We typically respond within 24 hours.</p>
+
+          <div class="info-list">
+            <div class="info-item">
+              <div class="info-label">Phone</div>
+              <div class="info-value"><a href="tel:+13466314089">(346) 631-4089</a></div>
+            </div>
+            <div class="info-item">
+              <div class="info-label">Email</div>
+              <div class="info-value"><a href="mailto:info@yourdomain.com">Gracefullivinghomecares@outlook.com</a></div>
+            </div>
+            <div class="info-item">
+              <div class="info-label">Service Area</div>
+              <div class="info-value">Houston, TX & surrounding areas</div>
+            </div>
+          </div>
+
+          <a class="btn btn-primary full" href="#contact">Get Started</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>About Graceful Living Home Cares</h2>
+          <p class="muted">
+            Our mission is to help clients live safely, comfortably, and with dignity at home.
+          </p>
+        </div>
+
+        <div class="cards">
+          <div class="card">
+            <h3>Respect & Dignity</h3>
+            <p>Care centered around each client’s routine, preferences, and comfort.</p>
+          </div>
+          <div class="card">
+            <h3>Dependable Support</h3>
+            <p>Consistent care with clear communication for families and loved ones.</p>
+          </div>
+          <div class="card">
+            <h3>Peace of Mind</h3>
+            <p>Professional, compassionate caregivers focused on safety and well-being.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section alt">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Services</h2>
+          <p class="muted">Personalized care plans for short-term or ongoing needs.</p>
+        </div>
+
+        <div class="service-grid">
+          <div class="service">
+            <h3>Personal Care</h3>
+            <ul>
+              <li>Bathing & grooming</li>
+              <li>Dressing assistance</li>
+              <li>Mobility support</li>
+            </ul>
+          </div>
+
+          <div class="service">
+            <h3>Companionship</h3>
+            <ul>
+              <li>Conversation & engagement</li>
+              <li>Meal companionship</li>
+              <li>Light activities</li>
+            </ul>
+          </div>
+
+          <div class="service">
+            <h3>Home Support</h3>
+            <ul>
+              <li>Light housekeeping</li>
+              <li>Laundry</li>
+              <li>Errands</li>
+            </ul>
+          </div>
+
+          <div class="service">
+            <h3>Medication Reminders</h3>
+            <ul>
+              <li>Scheduled reminders</li>
+              <li>Routine support</li>
+              <li>Family updates (as requested)</li>
+            </ul>
+          </div>
+
+          <div class="service">
+            <h3>Meals & Nutrition</h3>
+            <ul>
+              <li>Meal prep</li>
+              <li>Hydration reminders</li>
+              <li>Grocery support</li>
+            </ul>
+          </div>
+
+          <div class="service">
+            <h3>Transportation</h3>
+            <ul>
+              <li>Appointments</li>
+              <li>Pharmacy trips</li>
+              <li>Community outings</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="note">
+          <strong>Need something specific?</strong> Tell us what you need and we’ll tailor a care plan.
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="split">
+          <div>
+            <h2>Why Families Choose Us</h2>
+            <p class="muted">
+              We focus on consistent, respectful care with clear communication.
+            </p>
+            <ul class="checklist">
+              <li>Care that fits your schedule</li>
+              <li>Safety-focused support at home</li>
+              <li>Compassionate, professional service</li>
+              <li>Easy communication and updates</li>
+            </ul>
+          </div>
+
+          <div class="highlight">
+            <h3>Hours</h3>
+            <p class="muted">Update these anytime.</p>
+            <div class="hours">
+              <div><span>Mon–Fri</span><span>9:00 AM – 6:00 PM</span></div>
+              <div><span>Sat</span><span>9:00 AM – 6:00 PM</span></div>
+              <div><span>Sun</span><span>Closed</span></div>
+            </div>
+            <a class="btn btn-primary full" href="tel:+13466314089">Call (346) 631-4089</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container">
+        <div class="section-title">
+          <h2>Contact Us</h2>
+          <p class="muted">Fill this out and we’ll reach out to you.</p>
+        </div>
+
+        <div class="contact-grid">
+          <form class="form" onsubmit="return handleSubmit(event)">
+            <label>
+              Full Name
+              <input required name="name" placeholder="Your name" />
+            </label>
+
+            <label>
+              Phone
+              <input required name="phone" placeholder="(000) 000-0000" />
+            </label>
+
+            <label>
+              Email (optional)
+              <input type="email" name="email" placeholder="you@example.com" />
+            </label>
+
+            <label>
+              Message
+              <textarea required name="message" rows="5" placeholder="Tell us what you need help with..."></textarea>
+            </label>
+
+            <button class="btn btn-primary full" type="submit">Send Message</button>
+            <p id="formMsg" class="muted small"></p>
+
+            <p class="small muted">
+              *This form is a simple starter. For a real website, we’ll connect it to email or a form service.
+            </p>
+          </form>
+
+          <div class="contact-card">
+            <h3>Business Info</h3>
+            <div class="info-list">
+              <div class="info-item">
+                <div class="info-label">Phone</div>
+                <div class="info-value"><a href="tel:+10000000000">(000) 000-0000</a></div>
+              </div>
+              <div class="info-item">
+                <div class="info-label">Email</div>
+                <div class="info-value"><a href="mailto:info@yourdomain.com">info@yourdomain.com</a></div>
+              </div>
+              <div class="info-item">
+                <div class="info-label">Address (optional)</div>
+                <div class="info-value">Add your office address here</div>
+              </div>
+              <div class="info-item">
+                <div class="info-label">Service Area</div>
+                <div class="info-value">Houston & surrounding areas</div>
+              </div>
+            </div>
+
+            <div class="mini-faq">
+              <h4>Next step</h4>
+              <p class="muted">
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Graceful Living Home Cares. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
